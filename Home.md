@@ -1,1 +1,1 @@
-Welcome to the Mooz-Template wiki!
+moved to [here](//:docs.mysticplay.net/)
