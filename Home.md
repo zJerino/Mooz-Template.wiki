@@ -1,1 +1,1 @@
-moved to [here](//:docs.mysticplay.net/)
+moved to [here](https://docs.mysticplay.net/)
