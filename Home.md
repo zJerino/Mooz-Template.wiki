@@ -1,1 +1,1 @@
-moved to [here](https://docs.mysticplay.net/)
+moved to [here](https://docs.mysticplay.net/Mooz/)
